@@ -1,0 +1,6 @@
+{
+  // Cloudflare Worker that serves only the static site in public/ (nothing else in the repo is published)
+  "name": "nirmaan-services",
+  "compatibility_date": "2025-11-01",
+  "assets": { "directory": "./public" }
+}
